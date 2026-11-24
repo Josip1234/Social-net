@@ -67,4 +67,8 @@ INSERT INTO `registration` (`id`, `fname`, `lname`, `sex`, `dateofbirth`, `cityo
 (2, 'Ivan', 'Ivić', 'm', '1984-08-11', 'Bern', 'Švicarska', 'mojdomješvicarska', 0x46425f494d475f313733363230303235313431332e6a7067, 'iivic@gmail.com'),
 (3, 'Petra', 'Martić', 'z', '1965-12-28', 'Zagren', 'Hrvatska', 'volimtenis', 0x57494e5f32303137303130335f31305f32375f34375f50726f2e6a7067, 'pmartic@hotmail.com'),
 (4, 'Marko', 'Markić', 'm', '1985-05-06', 'Požega', 'Hrvatska', 'volimhrvatsku', '', 'mmarkic15@gmail.com'),
-(5, 'Kojaideja', 'Majketi', 'z', '1998-08-08', 'Sarajevo', 'Bosna i Hercegovina', 'štatibi', '', 'kojaideja@gmail.com');
+(5, 'Kojaideja', 'Majketi', 'z', '1998-08-08', 'Sarajevo', 'Bosna i Hercegovina', 'štatibi', '', 'kojaideja@gmail.com'); 
+
+alter table uloge add column email varchar(255) unique;
+alter table uloge add constraint email_fk foreign key(email) references registration(email); 
+alter table uloge modify column user_id int null;
