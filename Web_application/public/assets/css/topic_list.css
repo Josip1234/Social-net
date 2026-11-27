@@ -32,10 +32,48 @@
 }
 .dislikes{
   font-weight: lighter;
-  text-align: right;
+  
    font-size: large;
 }
 .topicContent{
   font-weight: bold;
   font-size: xx-large;
+}
+#like{
+  display: block;
+  width: 5%;
+  height: auto;
+}
+#dislike{
+  display: block;
+  width: 5%;
+  height: auto;
+}
+
+#revert{
+  display: block;
+  width: 5%;
+  height: auto;
+}
+
+#submitLike{
+
+  display: block;
+   background-color: white;
+}
+#submitDislike{
+  display: block;
+  background-color: white;
+}
+#resetLike{
+    display: block;
+  background-color: white;
+}
+.li_di_elements{
+  display: block;
+  margin-left: 85%;
+}
+.btn_like_dislike{
+  display: block;
+  margin-left: 50%;
 }
