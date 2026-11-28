@@ -72,3 +72,14 @@ INSERT INTO `registration` (`id`, `fname`, `lname`, `sex`, `dateofbirth`, `cityo
 alter table uloge add column email varchar(255) unique;
 alter table uloge add constraint email_fk foreign key(email) references registration(email); 
 alter table uloge modify column user_id int null;
+
+CREATE TABLE `imagehistory` (
+  `id` int(11) NOT NULL primary key auto_increment,
+  `useremail` varchar(255) NOT NULL,
+  `imageId` tinyint(4) NOT NULL,
+  `imageType` varchar(25) NOT NULL,
+  `imageData` longblob NOT NULL, 
+  CONSTRAINT `uemail_fk` FOREIGN KEY (`useremail`) REFERENCES `registration` (`email`) 
+);
+
+
