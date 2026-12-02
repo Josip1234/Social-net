@@ -40,6 +40,7 @@ echo "<a href='dodjeli_uloge.php' target='_blank' rel='noopener noreferrer'>User
 
 if($_SESSION['role']=="Administrator"){
 echo "<a href='trenutnifeedback.php' target='_blank' rel='noopener noreferrer'>Trenutni feedbackovi</a>";
+echo "<a href='update_roles_for_all.php' target='_blank' rel='noopener noreferrer'>Update all roles</a>";
 }
 ?>
 <a href="feedback.php" target="_blank" rel="noopener noreferrer">Feedback</a>

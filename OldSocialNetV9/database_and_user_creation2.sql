@@ -82,4 +82,7 @@ CREATE TABLE `imagehistory` (
   CONSTRAINT `uemail_fk` FOREIGN KEY (`useremail`) REFERENCES `registration` (`email`) 
 );
 
+alter table profilna add column email varchar(255) not null;
+alter table profilna modify column email varchar(255) null;
+alter table profilna add constraint username foreign key(email) references registration(email); 
 
