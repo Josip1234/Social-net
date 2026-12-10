@@ -22,7 +22,12 @@
                     </button>
 
                         <button type="reset" id="resetLike">
-                                <img src="assets/images/asset_images/undo.png" id="revert" alt="revert" >
+                                <img src="assets/images/asset_images/undo_like.png" id="revertLike" alt="revert" >
+               
+                        </button>
+                         <button type="reset" id="resetDislike">
+                                <img src="assets/images/asset_images/undo_dislike.png" id="revertDislike" alt="revert" >
+                               
                         </button>
                 </div>
          

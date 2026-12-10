@@ -24,6 +24,7 @@ function active(string $page,string $current):string{
     <link rel="stylesheet" href="assets/css/style.css"> 
      <?php if (active('forum/forum',$activePage)): ?>
           <script src="assets/js/dropdown.js"></script>
+          <script src="assets/js/update_like_dislike.js"></script>
         <link rel="stylesheet" href="assets/css/topic_list.css">
          <link rel="stylesheet" href="assets/css/pagination.css">
     <?php endif; ?>
