@@ -86,3 +86,10 @@ alter table profilna add column email varchar(255) not null;
 alter table profilna modify column email varchar(255) null;
 alter table profilna add constraint username foreign key(email) references registration(email); 
 
+create table obavljeno(
+id int not null primary key auto_increment,
+obavljeno tinyint not null,
+user_id int(11) not null,
+CONSTRAINT `userid_fk` FOREIGN KEY (`user_id`) REFERENCES `registration` (`id`) on update cascade on delete cascade);
+
+

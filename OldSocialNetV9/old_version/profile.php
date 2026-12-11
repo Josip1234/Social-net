@@ -44,6 +44,12 @@ echo "<a href='update_roles_for_all.php' target='_blank' rel='noopener noreferre
 }
 ?>
 <a href="feedback.php" target="_blank" rel="noopener noreferrer">Feedback</a>
+ <a href="terminirajprofil.php" target="_blank">Delete profile</a>
+ <a href="privacy.php" target="_blank" rel="noopener noreferrer">Terms of privacy</a>
+ <a href="profile.php">Profile of user</a>
+ <a href="profilna.php" target="_blank" rel="noopener noreferrer">Add profile picture</a>
+    <a href="update_profilne.php">Update profile picture</a>
+
 </nav>
     </div>
     <div class="pravila">

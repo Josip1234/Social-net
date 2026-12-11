@@ -30,6 +30,8 @@ echo "<a href='trenutnifeedback.php' target='_blank' rel='noopener noreferrer'>T
 <a href="index.html" target="_blank">Back to main page</a>
 <a href="profile.php" target="_blank" rel="noopener noreferrer">Profile of user</a>
 <a href="logout.php" target="_blank" rel="noopener noreferrer">Logout</a>
+ <a href="terminirajprofil.php" target="_blank">Delete profile</a>
+ <a href="profilna.php" target="_blank" rel="noopener noreferrer">Add profile picture</a>
 <?php 
 
 if($_SESSION['role']=="Administrator"){
@@ -37,6 +39,8 @@ echo "<a href='dodjeli_uloge.php' target='_blank' rel='noopener noreferrer'>User
 }
 ?>
 <a href="feedback.php" target="_blank" rel="noopener noreferrer">Add feedback</a>
+    <a href="update_profilne.php">Update profile picture</a>
+
 </nav>
 </div>
 <div class="pravila">
