@@ -7,25 +7,26 @@
      </div>
      <?php endif; unset($_SESSION['msg']);?>
             <ul class="ul">
-                <?php foreach ($topics as $value):?>
+                <?php $likeid=0; $dislikeid=0; foreach ($topics as $value):?>
                 <li><a href="?topicNumber=<?= $value["topicNumber"] ?>" class="topicContent"><?= $value["topicName"] ?></a>
                 <div class="li_di_elements">
-                    <span id="like" class="likes">Likes: <?= $value["likeNumbers"] ?></span>
-                    <span id="dislike" class="dislikes">Dislikes: <?= $value["dislikeNumbers"] ?></span>
+                    <?php $likeid++; $dislikeid++; ?>
+                    <span id="like<?= $likeid; ?>" class="likes">Likes: <?= $value["likeNumbers"] ?></span>
+                    <span id="dislike<?= $dislikeid; ?>" class="dislikes">Dislikes: <?= $value["dislikeNumbers"] ?></span>
                 </div>
                 <div class="btn_like_dislike">
-                               <button type="submit" id="submitLike"><img src="assets/images/asset_images/like_button_thumbs_up_cartoon_style.jpg" id="like" alt="like" >
+                               <button type="submit" id="submitLike" onclick="updateLike(<?= $likeid ?>)"><img src="assets/images/asset_images/like_button_thumbs_up_cartoon_style.jpg" id="like" alt="like" >
                 </button>
 
-                  <button type="submit" id="submitDislike">
+                  <button type="submit" id="submitDislike" onclick="updateDislike(<?= $dislikeid ?>)">
                     <img src="assets/images/asset_images/dislike_button_thumbs_up_cartoon_style.jpg" id="dislike" alt="dislike" >
                     </button>
 
-                        <button type="reset" id="resetLike">
+                        <button type="reset" id="resetLike" onclick="resetLike(<?= $likeid ?>,<?= $value["likeNumbers"] ?>)">
                                 <img src="assets/images/asset_images/undo_like.png" id="revertLike" alt="revert" >
                
                         </button>
-                         <button type="reset" id="resetDislike">
+                         <button type="reset" id="resetDislike"  onclick="resetDislike(<?= $dislikeid ?>,<?= $value["dislikeNumbers"] ?>)">
                                 <img src="assets/images/asset_images/undo_dislike.png" id="revertDislike" alt="revert" >
                                
                         </button>

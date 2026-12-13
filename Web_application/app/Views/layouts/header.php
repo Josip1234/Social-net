@@ -88,7 +88,7 @@ function active(string $page,string $current):string{
   </div>
 </div>
 <?php endif; ?>
-    <a href="index.php?page=forum/forum">Forum</a>
+    <a href="index.php?page=forum/forum" class="<?= active('forum/forum',$activePage) ?><?= active('forum/add_topic',$activePage) ?>">Forum</a>
     <?php if (active('forum/forum',$activePage)): ?>
         
          <div class="dropdown">

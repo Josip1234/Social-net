@@ -32,7 +32,7 @@
 }
 .dislikes{
   font-weight: lighter;
-  
+  margin-left: 42%;
    font-size: large;
 }
 .topicContent{
@@ -57,12 +57,12 @@
 }
 #revertLike{
   display: block;
-  width: 15%;
+  width: 30%;
   height: auto;
 }
 #revertDislike{
   display: block;
-  width: 15%;
+  width: 30%;
   height: auto;
 }
 
@@ -92,7 +92,7 @@
 }
 .li_di_elements{
   display: block;
-  margin-left: 85%;
+  margin-left: 90%;
 }
 .btn_like_dislike{
   display: flex;
