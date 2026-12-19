@@ -37,11 +37,11 @@ echo "<a href='trenutnifeedback.php' target='_blank' rel='noopener noreferrer'>T
     <a href="profile.php" target="_blank" rel="noopener noreferrer">Profile of user</a>
     <a href="logout.php" target="_blank" rel="noopener noreferrer">Logout</a>
     <a href="feedback.php" target="_blank" rel="noopener noreferrer">Add feedback</a>
-     <a href="terminirajprofil.php" target="_blank">Delete profile</a>
-     <a href="privacy.php">Terms of privacy</a>
-     <a href="profile.php">Profile of user</a>
-     <a href="profilna.php">Add profile picture</a>
-     <a href="update_profilne.php">Update profile picture</a>
+    <a href="terminirajprofil.php" target="_blank" rel="noopener noreferrer">Delete profile</a>
+    <a href="privacy.php" target="_blank" rel="noopener noreferrer">Terms of privacy</a>
+    <a href="profile.php" target="_blank" rel="noopener noreferrer">Profile of user</a>
+    <a href="profilna.php" target="_blank" rel="noopener noreferrer">Add profile picture</a>
+    <a href="update_profilne.php" target="_blank" rel="noopener noreferrer">Update profile picture</a>
 </nav>
     </div>
     <div class="pravila">
@@ -98,6 +98,8 @@ while($res=mysqli_fetch_array($result)){
                 <input type="submit" value="Dodjeli ulogu">
             </form>
             <?php 
+
+if($_SERVER['REQUEST_METHOD']=='POST'){
        $selected_user=$_POST['selectko'];
        $selectd_role=$_POST['selektiraj'];
        //echo "Selected user: ".$selected_user." Selected role: ". $selectd_role ."<br>";
@@ -110,11 +112,12 @@ while($res=mysqli_fetch_array($result)){
        $execute_query=mysqli_query($dbc,$update_query);
        if($execute_query){
         echo "Successfully updated role of user.";
+        echo "<script type='text/javascript'> document.location = 'update_roles_for_all.php'; </script>";
        } else{
 echo "Update failed.";
        }
        
-
+    }
 
 ?>
         </section>

@@ -92,4 +92,18 @@ obavljeno tinyint not null,
 user_id int(11) not null,
 CONSTRAINT `userid_fk` FOREIGN KEY (`user_id`) REFERENCES `registration` (`id`) on update cascade on delete cascade);
 
+create table serial_number(
+id int primary key auto_increment,
+serial varchar(255) unique);
+
+create table profile_image_history(
+id int primary key auto_increment,
+image_serial varchar(255) unique,
+imageId tinyint(4),
+imageType varchar(25),
+imageData longblob,
+email varchar(255),
+index user_indexes_in (email),
+constraint emailfk foreign key emailfk (email) references registration(email) on update cascade on delete cascade,
+constraint serial_fk foreign key serial_fk (image_serial) references serial_number(serial) on update cascade on delete cascade);
 
